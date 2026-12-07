@@ -1,0 +1,6 @@
+{
+  "name": "OLED Sync",
+  "description": "ESP32 OLED Notification & Telemetry Companion",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
